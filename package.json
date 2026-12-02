@@ -14,8 +14,8 @@
     "electron-builder": "^26.0.12"
   },
   "build": {
-    "appId": "com.notaspoderosas.desktop",
-    "productName": "Notas Poderosas",
+    "appId": "com.notasnaturaleza.desktop",
+    "productName": "Notas Naturaleza",
     "directories": {
       "output": "dist"
     },
