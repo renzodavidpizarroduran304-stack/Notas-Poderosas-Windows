@@ -27,3 +27,5 @@ jobs:
           path: dist/*.exe
           if-no-files-found: error
           retention-days: 30
+
+# Rebuild the latest botanical Windows installer on every main update.
